@@ -50,7 +50,7 @@ DBGenie receives three types of input:
 
 The main execution path was:
 
-![](https://raw.githubusercontent.com/jyqaaa/Image-Hosting/main/img/DBGenie%20example%E6%B5%81%E7%A8%8B%E5%9B%BE.png)
+![](./figures/DBGenie exampleWorkflow.png)
 
 The figure summarizes how DBGenie coordinates this execution. Task initialization places the requirements, access patterns, and target dialect in the Working State. At each stage, the Central Scheduler selects relevant context, invokes the responsible expert, and incorporates the resulting artifact back into the state. The initial Logical Model is checked by the 3NF Validator: failed evidence triggers a localized Logical Model repair, whereas a passing result enables Physical Design and Dialect Compilation. Runtime Testing then gathers DDL, SQL-test, and query-plan evidence through harness-mediated tools. Once the state is ready to finalize, the scheduler returns the validated DDL together with its Explanation.
 
