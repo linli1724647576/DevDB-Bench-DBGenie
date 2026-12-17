@@ -12,11 +12,11 @@ OpenHands selected its own checks through the terminal. DBGenie also used a 3NF 
 
 **Table 1. Mean scores across 51 tasks (%).** Missing or non-executable DDL received zero on all structural metrics.
 
-![Agent Comparison Report_table1](https://raw.githubusercontent.com/jyqaaa/Image-Hosting/main/img/Agent%20Comparison%20Report_table1.png)
+![](./figures/AgentComparisonReportTable1.png)
 
 **Table 2. Resource use per task.** Across backbones, DBGenie used more model calls (18.87 vs. 12.74) and tokens but recorded shorter mean runtime (351 vs. 765 seconds).
 
-![Agent Comparison Report_table3](https://raw.githubusercontent.com/jyqaaa/Image-Hosting/main/img/Agent%20Comparison%20Report_table3.png)
+![](./figures/AgentComparisonReportTable3.png)
 
 ## 3. Analysis
 
