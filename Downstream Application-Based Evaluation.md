@@ -12,7 +12,7 @@ The original study produced 612 DDL scripts from 51 applications, four methods, 
 
 The Test Expert in DBGenie (§5.2 of the paper) derives tests from intermediate design artifacts. A business rule omitted early in generation may therefore also be absent from the tests. We addressed this dependency by separating test construction from schema adaptation (Figure 1).
 
-![workflow](https://raw.githubusercontent.com/jyqaaa/Image-Hosting/main/img/workflow.png)
+![workflow](./figures/Downstream_workflow.png)
 
 *Figure 1. Evaluation protocol for one application. Only the adapter changes across candidate schemas and the reference design.*
 
