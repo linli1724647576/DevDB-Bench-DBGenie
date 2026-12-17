@@ -6,7 +6,7 @@ All error annotations were performed by three domain experts with expertise in d
 
 We grouped the identified database design errors into five primary categories: Entities and Attributes, Relationships and Semantics, Integrity and Business Rules, Physical Design, and Structure and Maintainability. Each primary category was further divided into several secondary categories.
 
-![error_distribution](https://raw.githubusercontent.com/jyqaaa/Image-Hosting/main/img/error_distribution.png)
+![error_distribution](./figures/error_distribution.png)
 
 ## 1. Entities and Attributes (50.75%)
 
